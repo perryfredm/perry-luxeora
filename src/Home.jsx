@@ -261,7 +261,10 @@ export default function Home() {
         <p>Shop Luxe. Gift Love. Live Happy.</p>
         <small>© Perry Luxeora. All rights reserved.</small>
       </footer>
-<nav className="bottom-nav">
+<button onClick={() => window.location.href = "/categories"}>
+  <Grid2X2 size={21} />
+  <span>Categories</span>
+</button>
   <button><HomeIcon size={21} /><span>Home</span></button>
   <button><Grid2X2 size={21} /><span>Categories</span></button>
   <button><Heart size={21} /><span>Favourites</span></button>
