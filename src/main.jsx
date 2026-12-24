@@ -1,4 +1,5 @@
 import React from "react";
+import Home from "./Home";
 import { createRoot } from "react-dom/client";
 import {
   ShoppingBag,
@@ -98,4 +99,4 @@ function App() {
   );
 }
 
-createRoot(document.getElementById("root")).render(<App />);
+createRoot(document.getElementById("root")).render(<Home />);

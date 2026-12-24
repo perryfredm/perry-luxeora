@@ -1,0 +1,360 @@
+/* PERRY LUXEORA - HOMEPAGE STYLES */
+
+.home-page {
+  background: #f8f3eb;
+  color: #321b16;
+  min-height: 100vh;
+  padding-bottom: 30px;
+  font-family: Arial, sans-serif;
+}
+
+/* ANNOUNCEMENT BAR */
+
+.announcement-bar {
+  background: #24120f;
+  color: #e8c77d;
+  text-align: center;
+  padding: 11px 8px;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+/* HEADER */
+
+.home-header {
+  background: #321b16;
+  color: #e8c77d;
+  padding: 20px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.brand-logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.brand-logo svg {
+  color: #e8c77d;
+  margin-bottom: 5px;
+}
+
+.brand-logo h1 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.brand-logo span {
+  font-size: 9px;
+  margin-top: 5px;
+  color: #f4e7d0;
+  letter-spacing: 1px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.header-actions button {
+  border: none;
+  background: transparent;
+  color: #e8c77d;
+  padding: 4px;
+  cursor: pointer;
+}
+
+.header-actions svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* PROMOTIONAL CAROUSEL */
+
+.promotion-section {
+  position: relative;
+  margin: 18px 12px;
+  min-height: 280px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #321b16, #68412f);
+  color: #fff3df;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  text-align: center;
+  padding: 25px 35px 40px;
+}
+
+.promotion-content {
+  max-width: 420px;
+  animation: fadeIn 0.5s ease;
+}
+
+.promotion-icon {
+  font-size: 53px;
+  margin-bottom: 12px;
+}
+
+.promotion-label {
+  color: #e8c77d;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.promotion-content h2 {
+  font-family: Georgia, serif;
+  font-size: 29px;
+  line-height: 1.25;
+  margin: 13px 0;
+}
+
+.promotion-content p {
+  color: #ead9c5;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.shop-button {
+  background: #e8c77d;
+  color: #321b16;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 20px;
+  margin-top: 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.carousel-arrow {
+  position: absolute;
+  top: 45%;
+  border: none;
+  background: rgba(255,255,255,0.15);
+  color: white;
+  width: 30px;
+  height: 35px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.carousel-arrow.left {
+  left: 7px;
+}
+
+.carousel-arrow.right {
+  right: 7px;
+}
+
+.carousel-dots {
+  position: absolute;
+  bottom: 15px;
+  display: flex;
+  gap: 7px;
+}
+
+.carousel-dots button {
+  width: 7px;
+  height: 7px;
+  border: none;
+  border-radius: 50%;
+  background: #a88b6a;
+  padding: 0;
+}
+
+.carousel-dots button.active {
+  background: #e8c77d;
+  width: 20px;
+  border-radius: 10px;
+}
+
+/* CATEGORY SECTION */
+
+.category-section,
+.collection-section {
+  padding: 20px 14px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.section-heading span {
+  color: #a47d45;
+  font-size: 9px;
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+
+.section-heading h2 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  margin: 5px 0 0;
+}
+
+.section-heading button {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  border: none;
+  background: transparent;
+  color: #805b36;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.category-scroller {
+  display: flex;
+  gap: 13px;
+  overflow-x: auto;
+  padding: 5px 2px 15px;
+  scrollbar-width: none;
+}
+
+.category-scroller::-webkit-scrollbar {
+  display: none;
+}
+
+.category-item {
+  min-width: 85px;
+  background: #fffdf9;
+  border: 1px solid #eadfce;
+  border-radius: 13px;
+  padding: 13px 7px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  color: #54352a;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.category-item.selected {
+  background: #321b16;
+  color: #e8c77d;
+  border-color: #321b16;
+}
+
+.category-icon {
+  font-size: 27px;
+}
+
+/* PRODUCT COLLECTIONS */
+
+.collection-section {
+  margin-top: 5px;
+}
+
+.empty-products {
+  min-height: 155px;
+  background: #eee4d5;
+  border: 1px solid #e5d5c0;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 25px 18px;
+  color: #79573d;
+}
+
+.empty-products svg {
+  color: #ad8549;
+  margin-bottom: 10px;
+}
+
+.empty-products h3 {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  margin: 5px 0;
+}
+
+.empty-products p {
+  font-size: 12px;
+  line-height: 1.6;
+  max-width: 280px;
+}
+
+/* FOOTER */
+
+.home-footer {
+  background: #321b16;
+  color: #e8c77d;
+  text-align: center;
+  padding: 35px 15px;
+  margin-top: 25px;
+}
+
+.home-footer h2 {
+  font-family: Georgia, serif;
+  margin: 8px 0;
+}
+
+.home-footer p {
+  font-size: 11px;
+  color: #f4e7d0;
+}
+
+.home-footer small {
+  display: block;
+  margin-top: 20px;
+  font-size: 10px;
+  color: #cbb89e;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TABLETS AND DESKTOP */
+
+@media (min-width: 768px) {
+  .home-header {
+    padding: 22px 45px;
+  }
+
+  .promotion-section {
+    margin: 25px auto;
+    max-width: 1100px;
+    min-height: 350px;
+  }
+
+  .promotion-content h2 {
+    font-size: 38px;
+  }
+
+  .category-section,
+  .collection-section {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .category-item {
+    min-width: 110px;
+  }
+}
