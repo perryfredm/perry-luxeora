@@ -10,11 +10,11 @@ import {
   ChevronLeft,
   ChevronRight,
   Gift,
-  Sparkles
-  Home,
-Grid2X2,
-ShoppingCart,
-UserRound
+  Sparkles,
+  Home as HomeIcon,
+  Grid2X2,
+  ShoppingCart,
+  UserRound
 } from "lucide-react";
 
 const categories = [
@@ -262,7 +262,7 @@ export default function Home() {
         <small>© Perry Luxeora. All rights reserved.</small>
       </footer>
 <nav className="bottom-nav">
-  <button><Home size={21} /><span>Home</span></button>
+  <button><HomeIcon size={21} /><span>Home</span></button>
   <button><Grid2X2 size={21} /><span>Categories</span></button>
   <button><Heart size={21} /><span>Favourites</span></button>
   <button><ShoppingCart size={21} /><span>Cart</span></button>
