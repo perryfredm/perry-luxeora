@@ -5,7 +5,7 @@ import {
   ShoppingBag,
   Heart,
   Bell,
-  Crown
+  Crown,
   ArrowRight,
   ChevronLeft,
   ChevronRight,
