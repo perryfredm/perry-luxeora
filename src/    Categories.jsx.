@@ -1,0 +1,52 @@
+import React from “react”;
+import {
+ArrowLeft,
+Search,
+ChevronRight
+} from “lucide-react”;
+import “./Categories.css”;
+
+const categories = [
+“Teddy Bears”,
+“Flowers”,
+“Gift Sets”,
+“Jewellery”,
+“Soft Toys”,
+“Caps”,
+“Shirts”,
+“Dresses”,
+“Shoes”,
+“Slippers”,
+“Phones”,
+“Watches”,
+“Computers”,
+“Other Gadgets”
+];
+
+export default function Categories() {
+return (
+<button onClick={() => window.history.back()}>
+Categories
+  <section className="categories-intro">
+    <span>EXPLORE OUR COLLECTION</span>
+    <h2>Find Something You'll Love</h2>
+    <p>Discover beautiful gifts, fashion and everyday essentials.</p>
+  </section>
+  <section className="categories-list">
+    {categories.map((category, index) => (
+      <button className="category-item" key={category}>
+        <span className="category-number">
+          {(index + 1).toString().padStart(2, "0")}
+        </span>
+        <span>{category}</span>
+        <ChevronRight size={19} />
+      </button>
+    ))}
+  </section>
+  <footer className="categories-footer">
+    Perry Luxeora · Shop Luxe. Gift Love. Live Happy.
+  </footer>
+</div>
+
+);
+}
