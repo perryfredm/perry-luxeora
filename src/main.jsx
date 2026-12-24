@@ -1,5 +1,6 @@
 import React from "react";
 import NewHome from "./Home";
+import Categories from "./Categories";
 import { createRoot } from "react-dom/client";
 import {
   ShoppingBag,
@@ -99,4 +100,6 @@ function App() {
   );
 }
 
-createRoot(document.getElementById("root")).render(<NewHome />);
+const isCategoriesPage = new URLSearchParams(window.location.search).get("page") === "categories";
+
+createRoot(document.getElementById("root")).render(isCategoriesPage ? <Categories /> : <NewHome />);
