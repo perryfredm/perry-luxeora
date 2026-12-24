@@ -99,4 +99,4 @@ function App() {
   );
 }
 
-createRoot(document.getElementById("root")).render(<Home />);
+createRoot(document.getElementById("root")).render(<NewHome />);
