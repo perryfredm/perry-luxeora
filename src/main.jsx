@@ -1,5 +1,5 @@
 import React from "react";
-import Home from "./Home";
+import NewHome from "./Home";
 import { createRoot } from "react-dom/client";
 import {
   ShoppingBag,
