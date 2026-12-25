@@ -1,6 +1,6 @@
 import React from "react";
 import NewHome from "./Home";
-import Categories from "./Categories";
+import Categories from "./Categories.jsx";
 import { createRoot } from "react-dom/client";
 import {
   ShoppingBag,
